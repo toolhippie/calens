@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/golang:1.27@sha256:a1141a722e4dc549b8965740c0d818be8bd17ade52a565687b7e449871bc2353 AS build
+FROM ghcr.io/dockhippie/golang:1.27@sha256:54b50c0abdfd4c48d19d2bfed8a3552108a5c5f03104e34da89b6a7faffa9fb5 AS build
 
 # renovate: datasource=github-tags depName=restic/calens
 ENV CALENS_VERSION=v0.4.0
