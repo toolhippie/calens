@@ -7,7 +7,7 @@ RUN git clone -b ${CALENS_VERSION} https://github.com/restic/calens.git /srv/app
   cd /srv/app/src && \
   GO111MODULE=on go install
 
-FROM ghcr.io/dockhippie/alpine:3.23@sha256:e9d0c7f6eb2f0334307338c6c8f844953c83cdf096173a101ab3567850b25dc9
+FROM ghcr.io/dockhippie/alpine:3.25@sha256:59493a3994c133c59d818660976172b2b66547140629137e4a930d5d62a5da27
 ENTRYPOINT [""]
 
 RUN apk update && \
